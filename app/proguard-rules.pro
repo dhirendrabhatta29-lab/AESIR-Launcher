@@ -7,8 +7,8 @@
 -renamesourcefileattribute SourceFile
 
 # Application, ViewModel & Data Layers
--keep class com.freelauncher.app.** { *; }
--keepclassmembers class com.freelauncher.app.** { *; }
+-keep class com.aesir.launcher.** { *; }
+-keepclassmembers class com.aesir.launcher.** { *; }
 
 # Room Database Rules
 -keep class * extends androidx.room.RoomDatabase

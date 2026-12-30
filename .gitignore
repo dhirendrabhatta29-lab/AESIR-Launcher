@@ -22,3 +22,8 @@ google-services.json
 
 built-apks/
 *.apk
+
+**/build/
+
+motionbridge/src/src/
+

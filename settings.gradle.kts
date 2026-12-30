@@ -22,6 +22,7 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "FREE Launcher"
+rootProject.name = "AESIR Launcher"
 
-include(":app")
+include(":app", ":motionbridge")
+
