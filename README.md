@@ -14,9 +14,9 @@ AESIR keeps the existing Kotlin and Jetpack Compose launcher features and uses a
 
 ## Project status
 
-AESIR is an early rebuild branch based on Aether Launcher v10.4.2. The launcher app and the optional motion bridge both compile. The bridge currently contains its libxposed API 102 entry point and Samsung Home/System UI scope metadata; target animation hooks are not implemented yet. iLauncher was inspected as a behavior reference, and its code/assets are not copied into AESIR.
+AESIR is an early rebuild branch based on Aether Launcher v10.4.2. The launcher app and the optional motion bridge both compile. The bridge currently contains its libxposed API 102 entry point and Samsung Home scope metadata; a version-specific spring-progress hook is implemented for the One UI 9 transition runner and still needs on-device validation. iLauncher was inspected as a behavior reference, and its code/assets are not copied into AESIR.
 
-This branch targets Android 7.0+ in the launcher module. Samsung Home/System UI integration is device and One UI version specific. The current bridge is scoped for `com.sec.android.app.launcher` and `com.android.systemui` and needs device validation before it can change animation behavior.
+This branch targets Android 7.0+ in the launcher module. Samsung Home/System UI integration is device and One UI version specific. The current bridge is scoped only for `com.sec.android.app.launcher`; its spring-progress adjustment is version-specific and needs on-device validation.
 
 ## Build
 
@@ -37,3 +37,4 @@ The launcher is independently installable and does not require LSPosed. The moti
 AESIR is based on the Aether Launcher source supplied by its owner. That source carries forward the Noma Launcher / FREE Launcher foundation created by Amal S Nair. Noma's MIT license and copyright notice are retained in [LICENSE](LICENSE). See the original project at [amalsnair535/noma-Launcher](https://github.com/amalsnair535/noma-Launcher).
 
 The optional motion bridge uses the libxposed API as a compile-only dependency. It does not bundle iLauncher code or assets.
+

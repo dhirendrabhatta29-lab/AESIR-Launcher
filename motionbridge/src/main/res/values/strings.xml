@@ -1,4 +1,5 @@
 <resources>
-    <string name="module_description">Optional AESIR motion integration for Samsung One UI Home and System UI.</string>
+    <string name="module_description">Optional AESIR window-transition smoothing for Samsung One UI Home. Enable this module only to test its spring-progress adjustment.</string>
     <string name="app_name">AESIR Motion Bridge</string>
 </resources>
+
